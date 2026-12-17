@@ -1,0 +1,7 @@
+# Local run inside the insightface-interface Docker image:
+#   repo mounted at /w (working dir), buffalo_l files mounted at /models/models/buffalo_l
+#   (only det_10g.onnx + w600k_r50.onnx, so no second detector gets picked up).
+scface_root: datasets/SCface
+xqlfw_root: datasets/XQLFW
+work_dir: work
+insightface_root: /models

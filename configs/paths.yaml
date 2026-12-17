@@ -1,0 +1,15 @@
+# Edit per machine. Paths below are for the RunPod network volume.
+# Everything for this research lives under ONE separate folder, apart from
+# the data of other projects:
+#
+#   /workspace/lqfr_research/
+#   ├── datasets/SCface/     (release agreement: never copy elsewhere)
+#   ├── datasets/XQLFW/
+#   └── work/                embeddings + intermediate files (not in git)
+#
+# TODO(verify): exact sub-folder names after inspecting the uploaded data.
+scface_root: /workspace/lqfr_research/datasets/SCface
+xqlfw_root: /workspace/lqfr_research/datasets/XQLFW
+work_dir: /workspace/lqfr_research/work
+# InsightFace model root (folder that contains models/buffalo_l)
+insightface_root: /workspace/lqfr_research/insightface

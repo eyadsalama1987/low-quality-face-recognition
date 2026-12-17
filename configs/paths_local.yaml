@@ -1,0 +1,6 @@
+# Local machine (Windows), relative to the repository root.
+# datasets/ and work/ are git-ignored.
+scface_root: datasets/SCface
+xqlfw_root: datasets/XQLFW
+work_dir: work
+insightface_root: ~/.insightface

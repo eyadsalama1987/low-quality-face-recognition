@@ -1,0 +1,31 @@
+# Datasets and everything derived from them stay off git
+# (SCface release agreement forbids redistribution).
+data/
+datasets/
+embeddings/
+work/
+*.npy
+*.npz
+*.pkl
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.zip
+*.tar
+*.gz
+# model weights
+*.onnx
+*.pth
+*.pt
+weights/
+# python / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+
+# reference papers (third-party PDFs)
+paper/Integrating*.pdf
+paper/build/

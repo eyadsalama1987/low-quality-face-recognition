@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+opencv-python-headless
+pillow
+pyyaml
+matplotlib
+insightface==0.7.3
+onnxruntime-gpu==1.23.2   # CUDA 12 build (1.24+ needs CUDA 13); works on Blackwell after a one-time JIT

@@ -1,0 +1,7 @@
+# RunPod, reading images from the pod's local disk (fast) instead of the
+# network volume (slow for many small files). run_pod.sh copies the needed
+# folders to /root/data first. Results/embeddings still go to the volume.
+scface_root: /root/data/SCface
+xqlfw_root: /root/data/XQLFW
+work_dir: /workspace/lqfr_research/work
+insightface_root: /workspace/lqfr_research/insightface
